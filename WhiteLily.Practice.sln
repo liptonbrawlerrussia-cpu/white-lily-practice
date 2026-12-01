@@ -1,0 +1,36 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLily.Core", "WhiteLily.Core\WhiteLily.Core.csproj", "{3A1D6043-5816-5B45-8595-7EFBBFCAD1ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLily.Before", "WhiteLily.Before\WhiteLily.Before.csproj", "{2C6468D0-CD05-5D23-BADB-FE034F14D21E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLily.App", "WhiteLily.App\WhiteLily.App.csproj", "{EEB907F4-0EE8-562A-A723-185FC90D8C83}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLily.Tests", "WhiteLily.Tests\WhiteLily.Tests.csproj", "{2503BF4E-F24B-5691-A7AB-55A81F7FD1A6}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {2503BF4E-F24B-5691-A7AB-55A81F7FD1A6}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {2503BF4E-F24B-5691-A7AB-55A81F7FD1A6}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {2503BF4E-F24B-5691-A7AB-55A81F7FD1A6}.Release|Any CPU.ActiveCfg = Debug|AnyCPU
+  {2503BF4E-F24B-5691-A7AB-55A81F7FD1A6}.Release|Any CPU.Build.0 = Debug|AnyCPU
+  {3A1D6043-5816-5B45-8595-7EFBBFCAD1ED}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {3A1D6043-5816-5B45-8595-7EFBBFCAD1ED}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {3A1D6043-5816-5B45-8595-7EFBBFCAD1ED}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+  {3A1D6043-5816-5B45-8595-7EFBBFCAD1ED}.Release|Any CPU.Build.0 = Release|AnyCPU
+  {2C6468D0-CD05-5D23-BADB-FE034F14D21E}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {2C6468D0-CD05-5D23-BADB-FE034F14D21E}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {2C6468D0-CD05-5D23-BADB-FE034F14D21E}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+  {2C6468D0-CD05-5D23-BADB-FE034F14D21E}.Release|Any CPU.Build.0 = Release|AnyCPU
+  {EEB907F4-0EE8-562A-A723-185FC90D8C83}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {EEB907F4-0EE8-562A-A723-185FC90D8C83}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {EEB907F4-0EE8-562A-A723-185FC90D8C83}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+  {EEB907F4-0EE8-562A-A723-185FC90D8C83}.Release|Any CPU.Build.0 = Release|AnyCPU
+ EndGlobalSection
+EndGlobal

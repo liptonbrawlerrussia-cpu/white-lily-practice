@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+ <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+ <PropertyGroup><Configuration Condition="'$(Configuration)'==''">Debug</Configuration><Platform Condition="'$(Platform)'==''">AnyCPU</Platform><ProjectGuid>{EEB907F4-0EE8-562A-A723-185FC90D8C83}</ProjectGuid><OutputType>WinExe</OutputType><RootNamespace>WhiteLily.App</RootNamespace><AssemblyName>WhiteLily.App</AssemblyName><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>7.3</LangVersion><OutputPath>bin\$(Configuration)\</OutputPath><DebugSymbols>true</DebugSymbols><DebugType>full</DebugType><DefineConstants>DEBUG;TRACE</DefineConstants><WarningLevel>4</WarningLevel><Deterministic>true</Deterministic></PropertyGroup>
+ <ItemGroup><Reference Include="System" /><Reference Include="System.Core" /><Reference Include="System.Data" /><Reference Include="System.Configuration" /><Reference Include="System.Drawing" /><Reference Include="System.Windows.Forms" /><Reference Include="System.Xml" /></ItemGroup>
+ <ItemGroup>
+  <Compile Include="MainForm.cs" />
+  <Compile Include="Program.cs" />
+  <None Include="App.config" />
+ </ItemGroup><ItemGroup>
+  <ProjectReference Include="..\WhiteLily.Core\WhiteLily.Core.csproj"><Project>{3A1D6043-5816-5B45-8595-7EFBBFCAD1ED}</Project><Name>WhiteLily.Core</Name></ProjectReference>
+ </ItemGroup>
+ <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
