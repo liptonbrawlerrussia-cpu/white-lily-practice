@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.log
+Data/
+artifacts/
+*.mdf
+*.ldf
+*.bak
+.env
+.env.*
